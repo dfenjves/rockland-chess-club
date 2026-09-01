@@ -117,7 +117,7 @@ export default function ClassesPage() {
                 </div>
                 <div className="flex items-center text-forest-700">
                   <AcademicCapIcon className="h-5 w-5 text-amber-600 mr-3" />
-                  <span style={{fontFamily: 'var(--font-baskerville)'}}>5-week session: May 19 - June 16</span>
+                  <span style={{fontFamily: 'var(--font-baskerville)'}}>4-week session: September 8 - September 29</span>
                 </div>
                 <div className="flex items-center text-forest-700">
                   <UserGroupIcon className="h-5 w-5 text-amber-600 mr-3" />
@@ -125,7 +125,7 @@ export default function ClassesPage() {
                 </div>
                 <div className="flex items-center text-forest-700">
                   <TrophyIcon className="h-5 w-5 text-amber-600 mr-3" />
-                  <span style={{fontFamily: 'var(--font-baskerville)'}}>$150 for complete 5-week session</span>
+                  <span style={{fontFamily: 'var(--font-baskerville)'}}>$150 for complete 4-week session</span>
                 </div>
               </div>
 
@@ -151,7 +151,7 @@ export default function ClassesPage() {
                 </ul>
               </div>
 
-              <a href="https://www.zeffy.com/en-US/ticketing/chess-classes-6th-session"
+              <a href="https://chess67.com/club/the-rockland-county-chess-club/events/chess-classes-youth-20260908"
                  target="_blank"
                  rel="noopener noreferrer"
                  className="btn-classical w-full inline-flex items-center justify-center space-x-2 group">
